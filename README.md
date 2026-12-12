@@ -1,11 +1,32 @@
 # Religionsresan
 
-Religionskunskap för åk 7–9: kristendom, judendom, islam, hinduism och buddhism – centrala tankegångar,
-heliga skrifter, högtider, gudshus, ritualer och variation inom varje tradition – samt sekulära
-livsåskådningar som humanism och ateism. Saklig och neutral: appen beskriver vad företrädare för
-traditionerna tror och gör.
+Sortera, jämför och besök: kristendom, judendom, islam, hinduism, buddhism och sekulära livsåskådningar – symboler, högtider, gudshus och riktningar.
+
+![Religionsresan](https://www.skolappar.org/images/ad9e9b2a8c4b9dc345766f5e5a4de62a.png)
+
+**Spela:** https://religionsresan.skolappar.org · **På Skolappar:** [skolappar.org/app/religionsresan](https://www.skolappar.org/app/religionsresan) · öppen källkod (MIT)
+
+## Om appen
+
+Religionsresan tar eleven genom fem världsreligioner och sekulära livsåskådningar som humanism och ateism. Eleven drar symboler, skrifter och begrepp till rätt tradition, jämför två religioner (bara den ena, den andra eller båda) och placerar högtider i kalendern – och upptäcker varför ramadan flyttar runt genom året. I Besöket går man in i en synagoga, moské, kyrka, mandir eller ett buddhistiskt tempel och hittar föremålen, med råd om vad man tänker på som besökare. Riktningar visar variationen inom traditionerna, och ett slutquiz blandar allt; efter varje fel kommer en förklaring.
+
+Lgr22: RE.7-9.1.2, RE.7-9.1.3, RE.7-9.1.4, RE.7-9.1.6. Gratis, utan konto och utan reklam.
+
+## Läroplanen
+
+Religionsresan följer Lgr22 och tränar det här centrala innehållet:
+
+- **Religionskunskap, åk 7–9 – Religioner och andra livsåskådningar:** Centrala tankegångar inom kristendom, islam, judendom, hinduism och buddhism. (RE.7-9.1.2)
+- **Religionskunskap, åk 7–9 – Religioner och andra livsåskådningar:** Likheter och skillnader i religiösa tolkningar och praktiker mellan och inom olika religioner. Huvudinriktningar inom kristendom och andra religioner. (RE.7-9.1.3)
+- **Religionskunskap, åk 7–9 – Religioner och andra livsåskådningar:** Tolkning av och samtal om religiös och livsåskådningsmässig symbolik och mening i Bibeln och andra religiösa urkunder, samt i ritualer och estetiska uttryck. (RE.7-9.1.4)
+- **Religionskunskap, åk 7–9 – Religioner och andra livsåskådningar:** Orientering om sekulära livsåskådningar och livshållningar, till exempel humanism och ateism. (RE.7-9.1.6)
+
+## Om Skolappar
+
+Religionsresan är en av apparna på [Skolappar](https://www.skolappar.org) – enkla pedagogiska appar som föräldrar bygger för att göra lärande tillgängligt för alla barn. Apparna följer svensk läroplan (Lgr22), är gratis att använda och är öppen källkod. Religionsresan körs på [Shipholm](https://shipholm.com), som driftar appar på servrar i EU.
 
 ## Stationerna
+
 1. **Sortera** – dra symboler, skrifter, högtider och begrepp till rätt tradition (sex lådor, inklusive sekulärt). 8 kort ur en bank på 47.
 2. **Jämför** – två traditioner: gäller påståendet den ena, den andra eller båda? 6 påståenden ur 24.
 3. **Högtidskalendern** – dra högtiden till en månad då den firas, eller till ”Flyttar runt genom året” (islams månkalender). 7 högtider ur 19.
@@ -15,17 +36,20 @@ traditionerna tror och gör.
 
 Efter ett fel visas alltid en förklaring. Varje omgång slutar med ett resultat och stjärnor som sparas på enheten.
 
-## Läroplanen (Lgr22, religionskunskap 7–9)
-- **RE.7-9.1.2** Centrala tankegångar inom kristendom, islam, judendom, hinduism och buddhism.
-- **RE.7-9.1.3** Likheter och skillnader i religiösa tolkningar och praktiker mellan och inom olika religioner. Huvudinriktningar inom kristendom och andra religioner.
-- **RE.7-9.1.4** Tolkning av och samtal om religiös och livsåskådningsmässig symbolik och mening i Bibeln och andra religiösa urkunder, samt i ritualer och estetiska uttryck.
-- **RE.7-9.1.6** Orientering om sekulära livsåskådningar och livshållningar, till exempel humanism och ateism.
-
-Samma id står i `curriculum.json` och i appens vy ”Till läraren”.
-
 ## Filerna
+
 - `app.js` – innehållet och stationerna. `core.js` – Skolappars motor (stationer, stjärnor, ljud, resultat), oförändrad.
 - `index.html`, `style.css`, `icon.svg`, `manifest.webmanifest`.
 
 Ren HTML, CSS och JavaScript utan byggsteg. Inga externa anrop utom Skolappars kodsnutt `kotten.js`.
 Symbolerna och gudshusen är ritade i koden som SVG.
+
+## Bygg en egen app
+
+Koppla din AI-agent (Claude, ChatGPT, Cursor med flera) till `https://www.skolappar.org/mcp`. Agenten får byggguiden, färdiga startmallar, maskoten Kotten och kontrollerna, och den skickar in den färdiga appen för granskning.
+
+Appen kan publiceras var som helst med en publik https-adress. [Shipholm](https://shipholm.com) är gjort för det: agenten publicerar i ett steg, varje push till `main` blir en ny version och appen körs i Europa.
+
+## Licens
+
+Koden är öppen källkod under MIT-licensen – se [LICENSE](LICENSE).
